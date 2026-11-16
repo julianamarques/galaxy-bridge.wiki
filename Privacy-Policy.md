@@ -25,8 +25,6 @@ Each feature asks for its permission separately, and you can leave any of them o
 | Battery, signal, carrier, storage, Do Not Disturb, Bluetooth accessories' names and battery | The phone's status in the Mac's menu bar | Your paired Mac |
 | The Mac's name and network address, the phone's name and model, and a device key | Pairing and reconnecting to your Mac | The key stays in the phone's secure hardware; the rest is kept on your two devices |
 
-The phone also keeps a short diagnostics log of connection events (no message, notification or call content) on the device, to help investigate connection problems. It is never sent anywhere.
-
 ## What the app doesn't do
 
 - It doesn't sell, share or transfer your data to anyone.

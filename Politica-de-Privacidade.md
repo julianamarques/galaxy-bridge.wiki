@@ -25,8 +25,6 @@ Cada recurso pede a sua permissão separadamente, e você pode deixar qualquer u
 | Bateria, sinal, operadora, armazenamento, Não perturbe, nome e bateria dos acessórios Bluetooth | O status do celular na barra de menus do Mac | Para o seu Mac pareado |
 | Nome e endereço de rede do Mac, nome e modelo do celular e uma chave do aparelho | Parear e reconectar ao Mac | A chave fica no hardware seguro do celular; o resto fica nos seus dois aparelhos |
 
-O celular também guarda um pequeno registro de diagnóstico dos eventos de conexão (sem conteúdo de mensagens, notificações ou ligações), para ajudar a investigar problemas de conexão. Ele nunca é enviado a lugar nenhum.
-
 ## O que o app não faz
 
 - Não vende, compartilha nem transfere seus dados para ninguém.
