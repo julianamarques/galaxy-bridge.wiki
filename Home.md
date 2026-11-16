@@ -1,1 +1,2 @@
-Welcome to the galaxy-bridge wiki!
+- [Privacy Policy](Privacy-Policy)
+- [Política de Privacidade](Politica-de-Privacidade)
