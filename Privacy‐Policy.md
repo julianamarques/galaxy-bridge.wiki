@@ -1,0 +1,1 @@
+Galaxy Bridge — Privacy Policy (placeholder, replaced right after)
